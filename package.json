@@ -1,0 +1,12 @@
+{
+  "name": "clockwork-orchard",
+  "version": "1.4.0",
+  "private": true,
+  "description": "Clockwork Orchard: a fictional slot game for certify.games demos. No real money.",
+  "type": "module",
+  "scripts": {
+    "build": "node client/build.mjs",
+    "start": "node server/server.mjs"
+  },
+  "engines": { "node": ">=22" }
+}
