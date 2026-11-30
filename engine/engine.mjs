@@ -4,6 +4,7 @@
 // multiple of 10 credits).
 export const SYMBOLS = { W: "Gear (wild)", O: "Golden apple", P: "Pear", C: "Cherry", A: "A", K: "K", Q: "Q", J: "J" };
 
+// The same strips are in reels.json, which certify.json declares so simulations can check every screen against them.
 export const REELS = [
   "OAKQJPACKQJWAKQJCAPQ",
   "AKPQJCAKOQJAKWQJPAKC",
